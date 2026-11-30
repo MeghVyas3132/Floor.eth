@@ -1,5 +1,19 @@
 [
  {
+  "chainId": 42161,
+  "chain": "arbitrum",
+  "block": 528688667,
+  "tx": "0x1d1c0d509e754a3ae1e8c2805b4979bdad01b65ad3f660a3bf724752c36a5cba",
+  "logIndex": 6,
+  "event": "DelegateSet",
+  "symbol": "rsETH",
+  "kind": "layerzero-oft",
+  "oapp": "0x4186bfc76e2e237523cbc30fd220fe055156b41f",
+  "emitter": "0x1a44076050125825900e736c501f859c50fE728c",
+  "delegate": "0xe15109D97e84cacEd271502C5D1DBbC50A4D6B0C",
+  "timestamp": 1795996019
+ },
+ {
   "chainId": 137,
   "chain": "polygon",
   "block": 98060441,

@@ -1,5 +1,271 @@
 [
  {
+  "chainId": 42161,
+  "chain": "arbitrum",
+  "block": 528913978,
+  "tx": "0x7fe1ac6ce4a288f5ab588137c59f86148bc40b4ca04b77f21dd9dd6478fe673b",
+  "logIndex": 1,
+  "event": "UlnConfigSet",
+  "symbol": "MOFT2",
+  "kind": "layerzero-oft",
+  "oapp": "0x32af9ed768b48745a8e805fbce5616d0bd9868cf",
+  "emitter": "0x7B9E184e07a6EE1aC23eAe0fe8D6Be2f663f05e6",
+  "eid": 30600,
+  "rawRequiredDVNs": 1,
+  "rawOptionalThreshold": 1,
+  "timestamp": 1796061066,
+  "effective": {
+   "eid": 30600,
+   "status": "LIVE",
+   "verifiers": 2,
+   "operators": [
+    "layerzero-labs",
+    "fidelity"
+   ],
+   "unmapped": [],
+   "library": "0x7B9E184e07a6EE1aC23eAe0fe8D6Be2f663f05e6",
+   "libraryIsDefault": false,
+   "confirmations": "10",
+   "resolvedAt": "latest",
+   "inUse": true
+  },
+  "singleVerifier": false
+ },
+ {
+  "chainId": 42161,
+  "chain": "arbitrum",
+  "block": 528913951,
+  "tx": "0xbf7ca456fbf10d6be2cb0ee32661671a35f734444cdc9f88f3dbb2792f486f90",
+  "logIndex": 0,
+  "event": "ReceiveLibrarySet",
+  "symbol": "MOFT2",
+  "kind": "layerzero-oft",
+  "oapp": "0x32af9ed768b48745a8e805fbce5616d0bd9868cf",
+  "emitter": "0x1a44076050125825900e736c501f859c50fE728c",
+  "eid": 30600,
+  "newLib": "0x7B9E184e07a6EE1aC23eAe0fe8D6Be2f663f05e6",
+  "timestamp": 1796061059,
+  "effective": {
+   "eid": 30600,
+   "status": "LIVE",
+   "verifiers": 2,
+   "operators": [
+    "layerzero-labs",
+    "fidelity"
+   ],
+   "unmapped": [],
+   "library": "0x7B9E184e07a6EE1aC23eAe0fe8D6Be2f663f05e6",
+   "libraryIsDefault": false,
+   "confirmations": "10",
+   "resolvedAt": "latest"
+  },
+  "singleVerifier": false
+ },
+ {
+  "chainId": 43114,
+  "chain": "avalanche",
+  "block": 101806777,
+  "tx": "0xf00b8b1f3add5aa5d8b8e3f5097e6108b84db1f207b77aeeaf8b1a734562dcd7",
+  "logIndex": 5,
+  "event": "ReceiveLibrarySet",
+  "symbol": "XAUT0",
+  "kind": "layerzero-adapter",
+  "oapp": "0x7e7866bc840aff9f517a49afdbfc9e7c7aba9a68",
+  "emitter": "0x1a44076050125825900e736c501f859c50fE728c",
+  "eid": 33002,
+  "newLib": "0xbf3521d309642FA9B1c91A08609505BA09752c61",
+  "timestamp": 1796044327,
+  "effective": {
+   "eid": 33002,
+   "status": "LIVE",
+   "verifiers": 3,
+   "operators": [
+    "usdt0",
+    "unmapped:0xc71b7a6cea0344f1a16049d839213689ba5d3807",
+    "canary"
+   ],
+   "unmapped": [
+    "0xc71b7a6cea0344f1a16049d839213689ba5d3807"
+   ],
+   "library": "0xbf3521d309642FA9B1c91A08609505BA09752c61",
+   "libraryIsDefault": false,
+   "confirmations": "1800",
+   "resolvedAt": 101806777
+  },
+  "singleVerifier": false
+ },
+ {
+  "chainId": 43114,
+  "chain": "avalanche",
+  "block": 101806777,
+  "tx": "0xf00b8b1f3add5aa5d8b8e3f5097e6108b84db1f207b77aeeaf8b1a734562dcd7",
+  "logIndex": 9,
+  "event": "UlnConfigSet",
+  "symbol": "XAUT0",
+  "kind": "layerzero-adapter",
+  "oapp": "0x7e7866bc840aff9f517a49afdbfc9e7c7aba9a68",
+  "emitter": "0xbf3521d309642FA9B1c91A08609505BA09752c61",
+  "eid": 33002,
+  "rawRequiredDVNs": 3,
+  "rawOptionalThreshold": 0,
+  "timestamp": 1796044327,
+  "effective": {
+   "eid": 33002,
+   "status": "LIVE",
+   "verifiers": 3,
+   "operators": [
+    "usdt0",
+    "unmapped:0xc71b7a6cea0344f1a16049d839213689ba5d3807",
+    "canary"
+   ],
+   "unmapped": [
+    "0xc71b7a6cea0344f1a16049d839213689ba5d3807"
+   ],
+   "library": "0xbf3521d309642FA9B1c91A08609505BA09752c61",
+   "libraryIsDefault": false,
+   "confirmations": "1800",
+   "resolvedAt": 101806777,
+   "inUse": true
+  },
+  "singleVerifier": false
+ },
+ {
+  "chainId": 57073,
+  "chain": "ink",
+  "block": 62530854,
+  "tx": "0xc0676848c24b896f1bf00d02ff18e014f8594e9d4dc539f1b594c73aa54cb5cd",
+  "logIndex": 34,
+  "event": "ReceiveLibrarySet",
+  "symbol": "USDT0",
+  "kind": "layerzero-adapter",
+  "oapp": "0x1cb6de532588fca4a21b7209de7c456af8434a65",
+  "emitter": "0xca29f3A6f966Cb2fc0dE625F8f325c0C46dbE958",
+  "eid": 33002,
+  "newLib": "0x473132bb594caEF281c68718F4541f73FE14Dc89",
+  "timestamp": 1796029265,
+  "effective": {
+   "eid": 33002,
+   "status": "LIVE",
+   "verifiers": 3,
+   "operators": [
+    "canary",
+    "usdt0",
+    "unmapped:0xfd699c690281a33fd262b28cc84896d0ea95ea9e"
+   ],
+   "unmapped": [
+    "0xfd699c690281a33fd262b28cc84896d0ea95ea9e"
+   ],
+   "library": "0x473132bb594caEF281c68718F4541f73FE14Dc89",
+   "libraryIsDefault": false,
+   "confirmations": "1800",
+   "resolvedAt": 62530854
+  },
+  "singleVerifier": false
+ },
+ {
+  "chainId": 57073,
+  "chain": "ink",
+  "block": 62530854,
+  "tx": "0xc0676848c24b896f1bf00d02ff18e014f8594e9d4dc539f1b594c73aa54cb5cd",
+  "logIndex": 38,
+  "event": "UlnConfigSet",
+  "symbol": "USDT0",
+  "kind": "layerzero-adapter",
+  "oapp": "0x1cb6de532588fca4a21b7209de7c456af8434a65",
+  "emitter": "0x473132bb594caEF281c68718F4541f73FE14Dc89",
+  "eid": 33002,
+  "rawRequiredDVNs": 3,
+  "rawOptionalThreshold": 0,
+  "timestamp": 1796029265,
+  "effective": {
+   "eid": 33002,
+   "status": "LIVE",
+   "verifiers": 3,
+   "operators": [
+    "canary",
+    "usdt0",
+    "unmapped:0xfd699c690281a33fd262b28cc84896d0ea95ea9e"
+   ],
+   "unmapped": [
+    "0xfd699c690281a33fd262b28cc84896d0ea95ea9e"
+   ],
+   "library": "0x473132bb594caEF281c68718F4541f73FE14Dc89",
+   "libraryIsDefault": false,
+   "confirmations": "1800",
+   "resolvedAt": 62530854,
+   "inUse": true
+  },
+  "singleVerifier": false
+ },
+ {
+  "chainId": 42161,
+  "chain": "arbitrum",
+  "block": 528799928,
+  "tx": "0x6f12f753a222801304c932f0e0fc34546720ca14c9c8b933f6a95d5f3531eebd",
+  "logIndex": 21,
+  "event": "ReceiveLibrarySet",
+  "symbol": "XAUT0",
+  "kind": "layerzero-adapter",
+  "oapp": "0xf40542a7b66ad7c68c459ee3679635d2fdb6df39",
+  "emitter": "0x1a44076050125825900e736c501f859c50fE728c",
+  "eid": 33002,
+  "newLib": "0x7B9E184e07a6EE1aC23eAe0fe8D6Be2f663f05e6",
+  "timestamp": 1796028919,
+  "effective": {
+   "eid": 33002,
+   "status": "LIVE",
+   "verifiers": 3,
+   "operators": [
+    "unmapped:0x6c191bfa3c576bdb8f4c36df089938cf76c024b7",
+    "usdt0",
+    "canary"
+   ],
+   "unmapped": [
+    "0x6c191bfa3c576bdb8f4c36df089938cf76c024b7"
+   ],
+   "library": "0x7B9E184e07a6EE1aC23eAe0fe8D6Be2f663f05e6",
+   "libraryIsDefault": false,
+   "confirmations": "1800",
+   "resolvedAt": "latest"
+  },
+  "singleVerifier": false
+ },
+ {
+  "chainId": 42161,
+  "chain": "arbitrum",
+  "block": 528799928,
+  "tx": "0x6f12f753a222801304c932f0e0fc34546720ca14c9c8b933f6a95d5f3531eebd",
+  "logIndex": 25,
+  "event": "UlnConfigSet",
+  "symbol": "XAUT0",
+  "kind": "layerzero-adapter",
+  "oapp": "0xf40542a7b66ad7c68c459ee3679635d2fdb6df39",
+  "emitter": "0x7B9E184e07a6EE1aC23eAe0fe8D6Be2f663f05e6",
+  "eid": 33002,
+  "rawRequiredDVNs": 3,
+  "rawOptionalThreshold": 0,
+  "timestamp": 1796028919,
+  "effective": {
+   "eid": 33002,
+   "status": "LIVE",
+   "verifiers": 3,
+   "operators": [
+    "unmapped:0x6c191bfa3c576bdb8f4c36df089938cf76c024b7",
+    "usdt0",
+    "canary"
+   ],
+   "unmapped": [
+    "0x6c191bfa3c576bdb8f4c36df089938cf76c024b7"
+   ],
+   "library": "0x7B9E184e07a6EE1aC23eAe0fe8D6Be2f663f05e6",
+   "libraryIsDefault": false,
+   "confirmations": "1800",
+   "resolvedAt": "latest",
+   "inUse": true
+  },
+  "singleVerifier": false
+ },
+ {
   "chainId": 1,
   "chain": "ethereum",
   "block": 26526101,

@@ -1,5 +1,63 @@
 [
  {
+  "chainId": 1,
+  "chain": "ethereum",
+  "block": 26535561,
+  "tx": "0xa02723e7d102fc39328cba478f420adb620784ac6bb408f3eb5eee631f4b94ad",
+  "logIndex": 548,
+  "event": "UlnConfigSet",
+  "symbol": "MOFT2",
+  "kind": "layerzero-oft",
+  "oapp": "0x32af9ed768b48745a8e805fbce5616d0bd9868cf",
+  "emitter": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+  "eid": 30600,
+  "rawRequiredDVNs": 1,
+  "rawOptionalThreshold": 1,
+  "timestamp": 1796131703,
+  "effective": {
+   "eid": 30600,
+   "status": "LIVE",
+   "verifiers": 2,
+   "operators": [
+    "layerzero-labs",
+    "fidelity"
+   ],
+   "unmapped": [],
+   "library": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+   "libraryIsDefault": false,
+   "confirmations": "10",
+   "resolvedAt": 26535561,
+   "inUse": true
+  },
+  "singleVerifier": false
+ },
+ {
+  "chainId": 1,
+  "chain": "ethereum",
+  "block": 26535559,
+  "tx": "0xcd37c281d3970f2f7ea8a098bf0314c639b9b3e469e28e2d44651f2719a5bd5d",
+  "logIndex": 733,
+  "event": "ReceiveLibrarySet",
+  "symbol": "MOFT2",
+  "kind": "layerzero-oft",
+  "oapp": "0x32af9ed768b48745a8e805fbce5616d0bd9868cf",
+  "emitter": "0x1a44076050125825900e736c501f859c50fE728c",
+  "eid": 30600,
+  "newLib": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+  "timestamp": 1796131679,
+  "effective": {
+   "eid": 30600,
+   "status": "CLOSED",
+   "verifiers": null,
+   "library": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+   "libraryIsDefault": false,
+   "confirmations": "5",
+   "note": "dead DVN or unreachable threshold: the route cannot verify messages",
+   "resolvedAt": 26535559
+  },
+  "singleVerifier": false
+ },
+ {
   "chainId": 42161,
   "chain": "arbitrum",
   "block": 528913978,

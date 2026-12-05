@@ -1,5 +1,5 @@
 {
- "block": 26562521,
+ "block": 26565407,
  "rpcs": [
   "eth-mainnet.public.blastapi.io",
   "api.zan.top",
@@ -87,7 +87,7 @@
     {
      "name": "inbound-limit",
      "eid": 30362,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "1797963",
      "outcome": "TEST_ERROR",
      "revert": "Error(from is blocked)",
@@ -163,7 +163,7 @@
     {
      "name": "inbound-limit",
      "eid": 30168,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "73932350",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -173,7 +173,7 @@
     {
      "name": "inbound-limit",
      "eid": 30184,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "73932350",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -434,7 +434,7 @@
     {
      "name": "inbound-limit",
      "eid": 30102,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -444,7 +444,7 @@
     {
      "name": "inbound-limit",
      "eid": 30106,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -454,7 +454,7 @@
     {
      "name": "inbound-limit",
      "eid": 30109,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -464,7 +464,7 @@
     {
      "name": "inbound-limit",
      "eid": 30110,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -474,7 +474,7 @@
     {
      "name": "inbound-limit",
      "eid": 30111,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -484,7 +484,7 @@
     {
      "name": "inbound-limit",
      "eid": 30158,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -494,7 +494,7 @@
     {
      "name": "inbound-limit",
      "eid": 30168,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -504,7 +504,7 @@
     {
      "name": "inbound-limit",
      "eid": 30184,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -514,7 +514,7 @@
     {
      "name": "inbound-limit",
      "eid": 30243,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -524,7 +524,7 @@
     {
      "name": "inbound-limit",
      "eid": 30255,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -534,7 +534,7 @@
     {
      "name": "inbound-limit",
      "eid": 30260,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -544,7 +544,7 @@
     {
      "name": "inbound-limit",
      "eid": 30274,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -554,7 +554,7 @@
     {
      "name": "inbound-limit",
      "eid": 30280,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -564,7 +564,7 @@
     {
      "name": "inbound-limit",
      "eid": 30332,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -574,7 +574,7 @@
     {
      "name": "inbound-limit",
      "eid": 30339,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -640,7 +640,7 @@
     {
      "name": "inbound-limit",
      "eid": 30168,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "14220839929",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -650,7 +650,7 @@
     {
      "name": "inbound-limit",
      "eid": 30184,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "14220839929",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -730,7 +730,7 @@
    "kind": "adapter",
    "sharedDecimals": 8,
    "tokenDecimals": 8,
-   "escrowTokens": 5.3503668,
+   "escrowTokens": 5.51801405,
    "eids": [
     30377
    ],
@@ -762,11 +762,11 @@
     {
      "name": "inbound-limit",
      "eid": 30377,
-     "forkBlock": 26562521,
-     "escrowSD": "535036680",
+     "forkBlock": 26565407,
+     "escrowSD": "551801405",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "535036680",
+     "maxAcceptedSD": "551801405",
      "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
     }
    ],
@@ -824,7 +824,7 @@
     {
      "name": "inbound-limit",
      "eid": 30280,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "1994564",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
@@ -876,7 +876,7 @@
     {
      "name": "inbound-limit",
      "eid": 30377,
-     "forkBlock": 26562521,
+     "forkBlock": 26565407,
      "escrowSD": "382748",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,

@@ -1,5 +1,19 @@
 [
  {
+  "chainId": 56,
+  "chain": "bsc",
+  "block": 138726640,
+  "tx": "0x6642a877fdc04b32e3990852ad14a95f5c8f5874391db59b4e5591d31141e5a7",
+  "logIndex": 414,
+  "event": "DelegateSet",
+  "symbol": "SOMI",
+  "kind": "layerzero-oft",
+  "oapp": "0xa9616e5e23ec1582c2828b025becf3ef610e266f",
+  "emitter": "0x1a44076050125825900e736c501f859c50fE728c",
+  "delegate": "0x15dFB30cE4bCf5c878Fa4CFFDf8624e597Ebe604",
+  "timestamp": 1796994053
+ },
+ {
   "chainId": 1,
   "chain": "ethereum",
   "block": 26535561,

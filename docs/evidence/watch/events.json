@@ -1,5 +1,33 @@
 [
  {
+  "chainId": 8453,
+  "chain": "base",
+  "block": 71721055,
+  "tx": "0xf85e4051cbb464b0df4f21cb25c31f28344c4db678189310e1b1792b37e18d1c",
+  "logIndex": 33,
+  "event": "DelegateSet",
+  "symbol": "SOMI",
+  "kind": "layerzero-oft",
+  "oapp": "0x47636b3188774a3e7273d85a537b9ba4ee7b2535",
+  "emitter": "0x1a44076050125825900e736c501f859c50fE728c",
+  "delegate": "0x4DA3f7bcb159480c9CE6357A35cc220459c2Ca69",
+  "timestamp": 1797534586
+ },
+ {
+  "chainId": 1,
+  "chain": "ethereum",
+  "block": 26652048,
+  "tx": "0xb23987b96a69759d9391b253e3f477e1b664e4afafaaae712529b06e744dbcbd",
+  "logIndex": 169,
+  "event": "DelegateSet",
+  "symbol": "SOMI",
+  "kind": "layerzero-oft",
+  "oapp": "0x1b0f6590d21dc02b92ad3a7d00f8884dc4f1aed9",
+  "emitter": "0x1a44076050125825900e736c501f859c50fE728c",
+  "delegate": "0x4DA3f7bcb159480c9CE6357A35cc220459c2Ca69",
+  "timestamp": 1797534419
+ },
+ {
   "chainId": 1,
   "chain": "ethereum",
   "block": 26644595,

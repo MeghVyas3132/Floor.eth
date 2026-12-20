@@ -1,5 +1,5 @@
 {
- "block": 161085076,
+ "block": 161094566,
  "rpcs": [
   "mainnet.optimism.io",
   "optimism-rpc.publicnode.com"
@@ -15,7 +15,7 @@
    "kind": "adapter",
    "sharedDecimals": 6,
    "tokenDecimals": 18,
-   "escrowTokens": 371508.045645,
+   "escrowTokens": 375255.427613,
    "eids": [
     30106,
     30110
@@ -65,21 +65,21 @@
     {
      "name": "inbound-limit",
      "eid": 30106,
-     "forkBlock": 161085076,
-     "escrowSD": "371508045645",
+     "forkBlock": 161094566,
+     "escrowSD": "375255427613",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "371508045645",
+     "maxAcceptedSD": "375255427613",
      "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30110,
-     "forkBlock": 161085076,
-     "escrowSD": "371508045645",
+     "forkBlock": 161094566,
+     "escrowSD": "375255427613",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "371508045645",
+     "maxAcceptedSD": "375255427613",
      "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
     }
    ],

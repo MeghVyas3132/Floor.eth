@@ -1,5 +1,118 @@
 [
  {
+  "chainId": 8453,
+  "chain": "base",
+  "block": 74249467,
+  "tx": "0x8f5bd1ff41ba5637eb4ed658dda85d79dadf3e4768cb3de276ec5ed2d21fe564",
+  "logIndex": 55,
+  "event": "UlnConfigSet",
+  "symbol": "SAND",
+  "kind": "layerzero-oft",
+  "oapp": "0xac531eb26ca1d21b85126de8fb87e80e09002dcf",
+  "emitter": "0xc70AB6f32772f59fBfc23889Caf4Ba3376C84bAf",
+  "eid": 30101,
+  "rawRequiredDVNs": 1,
+  "rawOptionalThreshold": 0,
+  "timestamp": 1798040269,
+  "effective": {
+   "eid": 30101,
+   "status": "LIVE",
+   "verifiers": 1,
+   "operators": [
+    "unmapped:0xc277ca33d5c33f280cb3afd173df0f5cad209dc6"
+   ],
+   "unmapped": [
+    "0xc277ca33d5c33f280cb3afd173df0f5cad209dc6"
+   ],
+   "library": "0xc70AB6f32772f59fBfc23889Caf4Ba3376C84bAf",
+   "libraryIsDefault": true,
+   "confirmations": "1",
+   "resolvedAt": 74249467,
+   "inUse": true
+  },
+  "singleVerifier": true
+ },
+ {
+  "chainId": 8453,
+  "chain": "base",
+  "block": 74248851,
+  "tx": "0x38aa19859c08b8d0bd6cabcf3f676ee44174e9a83f35279abf0785e37b8d4d8f",
+  "logIndex": 91,
+  "event": "DelegateSet",
+  "symbol": "SAND",
+  "kind": "layerzero-oft",
+  "oapp": "0xac531eb26ca1d21b85126de8fb87e80e09002dcf",
+  "emitter": "0x1a44076050125825900e736c501f859c50fE728c",
+  "delegate": "0xC277ca33d5c33f280CB3AFD173DF0F5CAd209DC6",
+  "timestamp": 1798040145
+ },
+ {
+  "chainId": 1,
+  "chain": "ethereum",
+  "block": 26692940,
+  "tx": "0x14513f5b49b8100ad32f5cec54afaba45a9812b3144584cda0cec68f711554e1",
+  "logIndex": 666,
+  "event": "UlnConfigSet",
+  "symbol": "USDe",
+  "kind": "layerzero-adapter",
+  "oapp": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
+  "emitter": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+  "eid": 30417,
+  "rawRequiredDVNs": 2,
+  "rawOptionalThreshold": 2,
+  "timestamp": 1798027079,
+  "effective": {
+   "eid": 30417,
+   "status": "LIVE",
+   "verifiers": 4,
+   "operators": [
+    "layerzero-labs",
+    "canary",
+    "horizen-labs",
+    "stablecoinx"
+   ],
+   "unmapped": [],
+   "library": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+   "libraryIsDefault": false,
+   "confirmations": "10",
+   "resolvedAt": 26692940,
+   "inUse": true
+  },
+  "singleVerifier": false
+ },
+ {
+  "chainId": 1,
+  "chain": "ethereum",
+  "block": 26692940,
+  "tx": "0x14513f5b49b8100ad32f5cec54afaba45a9812b3144584cda0cec68f711554e1",
+  "logIndex": 674,
+  "event": "ReceiveLibrarySet",
+  "symbol": "USDe",
+  "kind": "layerzero-adapter",
+  "oapp": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
+  "emitter": "0x1a44076050125825900e736c501f859c50fE728c",
+  "eid": 30417,
+  "newLib": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+  "timestamp": 1798027079,
+  "effective": {
+   "eid": 30417,
+   "status": "LIVE",
+   "verifiers": 4,
+   "operators": [
+    "layerzero-labs",
+    "canary",
+    "horizen-labs",
+    "stablecoinx"
+   ],
+   "unmapped": [],
+   "library": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+   "libraryIsDefault": false,
+   "confirmations": "10",
+   "resolvedAt": 26692940
+  },
+  "singleVerifier": false
+ },
+ {
   "chainId": 1868,
   "chain": "soneium",
   "block": 32257589,

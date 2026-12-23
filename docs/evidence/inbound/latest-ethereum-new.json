@@ -1,5 +1,5 @@
 {
- "block": 26694379,
+ "block": 26695962,
  "rpcs": [
   "eth-mainnet.public.blastapi.io",
   "api.zan.top",
@@ -87,7 +87,7 @@
     {
      "name": "inbound-limit",
      "eid": 30362,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "1797963",
      "outcome": "TEST_ERROR",
      "revert": "Error(from is blocked)",
@@ -148,19 +148,16 @@
     {
      "name": "inbound-limit",
      "eid": 30184,
-     "forkBlock": 26691968,
+     "forkBlock": 26695962,
      "escrowSD": "73932350",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "73932350",
-     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
-   "weakestUnboundedVerifiers": 2,
-   "stale": true,
-   "staleSince": 26694379,
-   "lastError": "RPC Request failed."
+   "weakestUnboundedVerifiers": 2
   },
   {
    "oapp": "0xc6f59a4fd50cac677b51558489e03138ac1784ec",
@@ -378,9 +375,16 @@
     },
     {
      "eid": 30332,
-     "status": "UNKNOWN",
-     "verifiers": null,
-     "note": "getReceiveLibrary failed: RPC Request failed."
+     "status": "LIVE",
+     "verifiers": 2,
+     "operators": [
+      "horizen-labs",
+      "layerzero-labs"
+     ],
+     "unmapped": [],
+     "library": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+     "libraryIsDefault": false,
+     "confirmations": "20"
     },
     {
      "eid": 30339,
@@ -405,7 +409,7 @@
     {
      "name": "inbound-limit",
      "eid": 30102,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -415,7 +419,7 @@
     {
      "name": "inbound-limit",
      "eid": 30106,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -425,7 +429,7 @@
     {
      "name": "inbound-limit",
      "eid": 30109,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -435,7 +439,7 @@
     {
      "name": "inbound-limit",
      "eid": 30110,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -445,7 +449,7 @@
     {
      "name": "inbound-limit",
      "eid": 30111,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -455,7 +459,7 @@
     {
      "name": "inbound-limit",
      "eid": 30158,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -465,7 +469,7 @@
     {
      "name": "inbound-limit",
      "eid": 30168,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -475,7 +479,7 @@
     {
      "name": "inbound-limit",
      "eid": 30184,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -485,7 +489,7 @@
     {
      "name": "inbound-limit",
      "eid": 30243,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -495,7 +499,7 @@
     {
      "name": "inbound-limit",
      "eid": 30255,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -505,7 +509,7 @@
     {
      "name": "inbound-limit",
      "eid": 30260,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -515,7 +519,7 @@
     {
      "name": "inbound-limit",
      "eid": 30274,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -525,7 +529,7 @@
     {
      "name": "inbound-limit",
      "eid": 30280,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -535,7 +539,7 @@
     {
      "name": "inbound-limit",
      "eid": 30332,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -545,7 +549,7 @@
     {
      "name": "inbound-limit",
      "eid": 30339,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(FXS::_moveVotes: vote amount underflows)",
@@ -596,12 +600,12 @@
     {
      "name": "inbound-limit",
      "eid": 30184,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "14220839929",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "14220839929",
-     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(FXS::_moveVotes: vote amount underflows)) \u2192 REVIEW: full+1 revert is not a known balance error"
+     "proof": "full escrow released in one inbound message · full+1 reverts (Error(FXS::_moveVotes: vote amount underflows)) → REVIEW: full+1 revert is not a known balance error"
     }
    ],
    "crossCheck": "agree",
@@ -708,12 +712,12 @@
     {
      "name": "inbound-limit",
      "eid": 30377,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "49809041",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "49809041",
-     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -727,10 +731,7 @@
    "lzVersion": "v1",
    "eids": [],
    "outcome": "NO_PEERS",
-   "results": [],
-   "stale": true,
-   "staleSince": 26694379,
-   "lastError": "RPC Request failed."
+   "results": []
   },
   {
    "oapp": "0xa2d339411624cfb6243f909b064e07320919ee3f",
@@ -773,12 +774,12 @@
     {
      "name": "inbound-limit",
      "eid": 30280,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "1994564",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "1994564",
-     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -825,12 +826,12 @@
     {
      "name": "inbound-limit",
      "eid": 30377,
-     "forkBlock": 26694379,
+     "forkBlock": 26695962,
      "escrowSD": "382748",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "382748",
-     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -845,6 +846,6 @@
  },
  "selfCheck": {
   "ok": true,
-  "detail": "non-endpoint \u2192 OnlyEndpoint(0x000000000000000000000000000000000000bEEF); wrong peer \u2192 OnlyPeer(30110,0xabababababababababababababababababababababababababababababababab)"
+  "detail": "non-endpoint → OnlyEndpoint(0x000000000000000000000000000000000000bEEF); wrong peer → OnlyPeer(30110,0xabababababababababababababababababababababababababababababababab)"
  }
 }

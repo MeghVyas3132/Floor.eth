@@ -1,5 +1,5 @@
 {
- "block": 140994764,
+ "block": 141059641,
  "rpcs": [
   "bsc-dataseed.bnbchain.org",
   "bsc-rpc.publicnode.com"
@@ -15,7 +15,7 @@
    "kind": "adapter",
    "sharedDecimals": 6,
    "tokenDecimals": 18,
-   "escrowTokens": 1.801257,
+   "escrowTokens": 1.799807,
    "eids": [
     30361
    ],
@@ -49,11 +49,11 @@
     {
      "name": "inbound-limit",
      "eid": 30361,
-     "forkBlock": 140994764,
-     "escrowSD": "1801257",
+     "forkBlock": 141059641,
+     "escrowSD": "1799807",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "1801257",
+     "maxAcceptedSD": "1799807",
      "proof": "full escrow released in one inbound message · full+1 reverts (Error(BEP20: transfer amount exceeds balance)) → escrow is the only ceiling"
     }
    ],

@@ -1,5 +1,5 @@
 {
- "block": 26716990,
+ "block": 26718115,
  "rpcs": [
   "eth-mainnet.public.blastapi.io",
   "api.zan.top",
@@ -48,12 +48,12 @@
     {
      "name": "inbound-limit",
      "eid": 30465,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "180668",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "180668",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -99,12 +99,12 @@
     {
      "name": "inbound-limit",
      "eid": 30367,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "29297875218",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "29297875218",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -160,12 +160,12 @@
     {
      "name": "inbound-limit",
      "eid": 30342,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "1124131",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "1124131",
-     "proof": "full escrow released in one inbound message · full+1 reverts (InsufficientFunds()) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (InsufficientFunds()) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -213,12 +213,12 @@
     {
      "name": "inbound-limit",
      "eid": 30362,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "132192847277",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "132192847277",
-     "proof": "full escrow released in one inbound message · full+1 reverts (InsufficientFunds()) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (InsufficientFunds()) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -361,72 +361,72 @@
     {
      "name": "inbound-limit",
      "eid": 30109,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "INBOUND_LIMIT",
      "revert": "RateLimitExceeded()",
-     "maxAcceptedSD": "759999629800000",
-     "proof": "credits by minting (a credit succeeded with an empty escrow) · uint64-max reverts (RateLimitExceeded()) · max accepted 759999629800000 SD · app-layer cap"
+     "maxAcceptedSD": "760000000000000",
+     "proof": "credits by minting (a credit succeeded with an empty escrow) \u00b7 uint64-max reverts (RateLimitExceeded()) \u00b7 max accepted 760000000000000 SD \u00b7 app-layer cap"
     },
     {
      "name": "inbound-limit",
      "eid": 30110,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "INBOUND_LIMIT",
      "revert": "RateLimitExceeded()",
-     "maxAcceptedSD": "759999629800000",
-     "proof": "credits by minting (a credit succeeded with an empty escrow) · uint64-max reverts (RateLimitExceeded()) · max accepted 759999629800000 SD · app-layer cap"
+     "maxAcceptedSD": "760000000000000",
+     "proof": "credits by minting (a credit succeeded with an empty escrow) \u00b7 uint64-max reverts (RateLimitExceeded()) \u00b7 max accepted 760000000000000 SD \u00b7 app-layer cap"
     },
     {
      "name": "inbound-limit",
      "eid": 30168,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "INBOUND_LIMIT",
      "revert": "RateLimitExceeded()",
-     "maxAcceptedSD": "759999629800000",
-     "proof": "credits by minting (a credit succeeded with an empty escrow) · uint64-max reverts (RateLimitExceeded()) · max accepted 759999629800000 SD · app-layer cap"
+     "maxAcceptedSD": "760000000000000",
+     "proof": "credits by minting (a credit succeeded with an empty escrow) \u00b7 uint64-max reverts (RateLimitExceeded()) \u00b7 max accepted 760000000000000 SD \u00b7 app-layer cap"
     },
     {
      "name": "inbound-limit",
      "eid": 30274,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "INBOUND_LIMIT",
      "revert": "RateLimitExceeded()",
-     "maxAcceptedSD": "759999629800000",
-     "proof": "credits by minting (a credit succeeded with an empty escrow) · uint64-max reverts (RateLimitExceeded()) · max accepted 759999629800000 SD · app-layer cap"
+     "maxAcceptedSD": "760000000000000",
+     "proof": "credits by minting (a credit succeeded with an empty escrow) \u00b7 uint64-max reverts (RateLimitExceeded()) \u00b7 max accepted 760000000000000 SD \u00b7 app-layer cap"
     },
     {
      "name": "inbound-limit",
      "eid": 30339,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "INBOUND_LIMIT",
      "revert": "RateLimitExceeded()",
-     "maxAcceptedSD": "759999629800000",
-     "proof": "credits by minting (a credit succeeded with an empty escrow) · uint64-max reverts (RateLimitExceeded()) · max accepted 759999629800000 SD · app-layer cap"
+     "maxAcceptedSD": "760000000000000",
+     "proof": "credits by minting (a credit succeeded with an empty escrow) \u00b7 uint64-max reverts (RateLimitExceeded()) \u00b7 max accepted 760000000000000 SD \u00b7 app-layer cap"
     },
     {
      "name": "inbound-limit",
      "eid": 30396,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "INBOUND_LIMIT",
      "revert": "RateLimitExceeded()",
-     "maxAcceptedSD": "759999629800000",
-     "proof": "credits by minting (a credit succeeded with an empty escrow) · uint64-max reverts (RateLimitExceeded()) · max accepted 759999629800000 SD · app-layer cap"
+     "maxAcceptedSD": "760000000000000",
+     "proof": "credits by minting (a credit succeeded with an empty escrow) \u00b7 uint64-max reverts (RateLimitExceeded()) \u00b7 max accepted 760000000000000 SD \u00b7 app-layer cap"
     },
     {
      "name": "inbound-limit",
      "eid": 30600,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "INBOUND_LIMIT",
      "revert": "RateLimitExceeded()",
-     "maxAcceptedSD": "759999629800000",
-     "proof": "credits by minting (a credit succeeded with an empty escrow) · uint64-max reverts (RateLimitExceeded()) · max accepted 759999629800000 SD · app-layer cap"
+     "maxAcceptedSD": "760000000000000",
+     "proof": "credits by minting (a credit succeeded with an empty escrow) \u00b7 uint64-max reverts (RateLimitExceeded()) \u00b7 max accepted 760000000000000 SD \u00b7 app-layer cap"
     }
    ],
    "crossCheck": "agree",
@@ -472,12 +472,12 @@
     {
      "name": "inbound-limit",
      "eid": 30370,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "26832025",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "26832025",
-     "proof": "full escrow released in one inbound message · full+1 reverts (InsufficientFunds()) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (InsufficientFunds()) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -525,12 +525,12 @@
     {
      "name": "inbound-limit",
      "eid": 30336,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "1277111880153",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "1277111880153",
-     "proof": "full escrow released in one inbound message · full+1 reverts (InsufficientFunds()) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (InsufficientFunds()) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -662,7 +662,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "RateLimitExceeded()",
      "maxAcceptedSD": "225000000000000",
-     "proof": "credits by minting (a credit succeeded with an empty escrow) · uint64-max reverts (RateLimitExceeded()) · max accepted 225000000000000 SD · app-layer cap"
+     "proof": "credits by minting (a credit succeeded with an empty escrow) \u00b7 uint64-max reverts (RateLimitExceeded()) \u00b7 max accepted 225000000000000 SD \u00b7 app-layer cap"
     },
     {
      "name": "inbound-limit",
@@ -672,7 +672,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "RateLimitExceeded()",
      "maxAcceptedSD": "225000000000000",
-     "proof": "credits by minting (a credit succeeded with an empty escrow) · uint64-max reverts (RateLimitExceeded()) · max accepted 225000000000000 SD · app-layer cap"
+     "proof": "credits by minting (a credit succeeded with an empty escrow) \u00b7 uint64-max reverts (RateLimitExceeded()) \u00b7 max accepted 225000000000000 SD \u00b7 app-layer cap"
     },
     {
      "name": "inbound-limit",
@@ -682,7 +682,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "RateLimitExceeded()",
      "maxAcceptedSD": "225000000000000",
-     "proof": "credits by minting (a credit succeeded with an empty escrow) · uint64-max reverts (RateLimitExceeded()) · max accepted 225000000000000 SD · app-layer cap"
+     "proof": "credits by minting (a credit succeeded with an empty escrow) \u00b7 uint64-max reverts (RateLimitExceeded()) \u00b7 max accepted 225000000000000 SD \u00b7 app-layer cap"
     },
     {
      "name": "inbound-limit",
@@ -692,7 +692,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "RateLimitExceeded()",
      "maxAcceptedSD": "225000000000000",
-     "proof": "credits by minting (a credit succeeded with an empty escrow) · uint64-max reverts (RateLimitExceeded()) · max accepted 225000000000000 SD · app-layer cap"
+     "proof": "credits by minting (a credit succeeded with an empty escrow) \u00b7 uint64-max reverts (RateLimitExceeded()) \u00b7 max accepted 225000000000000 SD \u00b7 app-layer cap"
     },
     {
      "name": "inbound-limit",
@@ -702,7 +702,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "RateLimitExceeded()",
      "maxAcceptedSD": "225000000000000",
-     "proof": "credits by minting (a credit succeeded with an empty escrow) · uint64-max reverts (RateLimitExceeded()) · max accepted 225000000000000 SD · app-layer cap"
+     "proof": "credits by minting (a credit succeeded with an empty escrow) \u00b7 uint64-max reverts (RateLimitExceeded()) \u00b7 max accepted 225000000000000 SD \u00b7 app-layer cap"
     },
     {
      "name": "inbound-limit",
@@ -712,11 +712,14 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "RateLimitExceeded()",
      "maxAcceptedSD": "225000000000000",
-     "proof": "credits by minting (a credit succeeded with an empty escrow) · uint64-max reverts (RateLimitExceeded()) · max accepted 225000000000000 SD · app-layer cap"
+     "proof": "credits by minting (a credit succeeded with an empty escrow) \u00b7 uint64-max reverts (RateLimitExceeded()) \u00b7 max accepted 225000000000000 SD \u00b7 app-layer cap"
     }
    ],
    "crossCheck": "agree",
-   "weakestUnboundedVerifiers": null
+   "weakestUnboundedVerifiers": null,
+   "stale": true,
+   "staleSince": 26718115,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0xa755782a71bb7ae05ce9b74646ddb52206b96a65",
@@ -780,7 +783,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "798563744377",
-     "proof": "full escrow released in one inbound message · full+1 reverts (InsufficientFunds()) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (InsufficientFunds()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -790,11 +793,14 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "798563744377",
-     "proof": "full escrow released in one inbound message · full+1 reverts (InsufficientFunds()) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (InsufficientFunds()) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
-   "weakestUnboundedVerifiers": 3
+   "weakestUnboundedVerifiers": 3,
+   "stale": true,
+   "staleSince": 26718115,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0x1f748c76de468e9d11bd340fa9d5cbadf315dfb0",
@@ -805,7 +811,7 @@
    "kind": "adapter",
    "sharedDecimals": 6,
    "tokenDecimals": 6,
-   "escrowTokens": 25015890.869495,
+   "escrowTokens": 25386540.257041,
    "eids": [
     30110,
     30125,
@@ -896,8 +902,8 @@
     {
      "name": "inbound-limit",
      "eid": 30110,
-     "forkBlock": 26716990,
-     "escrowSD": "25015890869495",
+     "forkBlock": 26718115,
+     "escrowSD": "25386540257041",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -906,8 +912,8 @@
     {
      "name": "inbound-limit",
      "eid": 30125,
-     "forkBlock": 26716990,
-     "escrowSD": "25015890869495",
+     "forkBlock": 26718115,
+     "escrowSD": "25386540257041",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -916,8 +922,8 @@
     {
      "name": "inbound-limit",
      "eid": 30168,
-     "forkBlock": 26716990,
-     "escrowSD": "25015890869495",
+     "forkBlock": 26718115,
+     "escrowSD": "25386540257041",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -926,8 +932,8 @@
     {
      "name": "inbound-limit",
      "eid": 30343,
-     "forkBlock": 26716990,
-     "escrowSD": "25015890869495",
+     "forkBlock": 26718115,
+     "escrowSD": "25386540257041",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -936,8 +942,8 @@
     {
      "name": "inbound-limit",
      "eid": 30420,
-     "forkBlock": 26716990,
-     "escrowSD": "25015890869495",
+     "forkBlock": 26718115,
+     "escrowSD": "25386540257041",
      "outcome": "TEST_ERROR",
      "revert": "InvalidMsgType(0)",
      "maxAcceptedSD": null,
@@ -987,12 +993,12 @@
     {
      "name": "inbound-limit",
      "eid": 30184,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "6439418436",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "6439418436",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -1041,12 +1047,12 @@
     {
      "name": "inbound-limit",
      "eid": 30403,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "1023200071",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "1023200071",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -1418,7 +1424,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1428,7 +1434,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1438,7 +1444,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1448,7 +1454,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1458,7 +1464,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1468,7 +1474,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1478,7 +1484,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1488,7 +1494,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1498,7 +1504,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1508,7 +1514,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1518,7 +1524,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1528,7 +1534,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1538,7 +1544,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1548,7 +1554,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1558,7 +1564,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1568,7 +1574,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1578,7 +1584,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1588,7 +1594,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1598,7 +1604,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1608,7 +1614,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -1618,11 +1624,14 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3033458471569982",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
-   "weakestUnboundedVerifiers": 3
+   "weakestUnboundedVerifiers": 3,
+   "stale": true,
+   "staleSince": 26718115,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0x811ed79db9d34e83bdb73df6c3e07961cfb0d5c0",
@@ -1748,7 +1757,10 @@
     }
    ],
    "crossCheck": "unavailable",
-   "weakestUnboundedVerifiers": null
+   "weakestUnboundedVerifiers": null,
+   "stale": true,
+   "staleSince": 26718115,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0x933597a323eb81cae705c5bc29985172fd5a3973",
@@ -1801,12 +1813,12 @@
     {
      "name": "inbound-limit",
      "eid": 30465,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "3532271276620",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "3532271276620",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -1841,7 +1853,7 @@
    "kind": "adapter",
    "sharedDecimals": 6,
    "tokenDecimals": 18,
-   "escrowTokens": 2376184974.011979,
+   "escrowTokens": 2376216637.576583,
    "eids": [
     30102,
     30106,
@@ -2248,232 +2260,232 @@
     {
      "name": "inbound-limit",
      "eid": 30102,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30106,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30108,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30110,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30111,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30168,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30181,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30184,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30255,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30274,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30322,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30339,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30343,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30362,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30367,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30383,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30390,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30398,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30410,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30416,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30417,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30420,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30600,
-     "forkBlock": 26716990,
-     "escrowSD": "2376184974011979",
+     "forkBlock": 26718115,
+     "escrowSD": "2376216637576583",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "2376184974011979",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "maxAcceptedSD": "2376216637576583",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -2520,12 +2532,12 @@
     {
      "name": "inbound-limit",
      "eid": 30465,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "1000000",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "1000000",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -2590,22 +2602,22 @@
     {
      "name": "inbound-limit",
      "eid": 30110,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "220931415",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "220931415",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30184,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "220931415",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "220931415",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -2620,7 +2632,7 @@
    "kind": "adapter",
    "sharedDecimals": 8,
    "tokenDecimals": 8,
-   "escrowTokens": 774.26322795,
+   "escrowTokens": 774.76322795,
    "eids": [
     30102,
     30106,
@@ -2972,212 +2984,212 @@
     {
      "name": "inbound-limit",
      "eid": 30102,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30106,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30108,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30111,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30184,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30199,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30279,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30280,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30316,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30320,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30332,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30335,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30336,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30340,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30362,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30367,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30378,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30380,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30388,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30390,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
      "eid": 30500,
-     "forkBlock": 26716990,
-     "escrowSD": "77426322795",
+     "forkBlock": 26718115,
+     "escrowSD": "77476322795",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
-     "maxAcceptedSD": "77426322795",
-     "proof": "full escrow released in one inbound message · full+1 reverts (FailedInnerCall()) → escrow is the only ceiling"
+     "maxAcceptedSD": "77476322795",
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (FailedInnerCall()) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -3226,12 +3238,12 @@
     {
      "name": "inbound-limit",
      "eid": 30403,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "187093875",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "187093875",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -3283,11 +3295,14 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "1733569661",
-     "proof": "full escrow released in one inbound message · full+1 reverts (revert (no data)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (revert (no data)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
-   "weakestUnboundedVerifiers": 3
+   "weakestUnboundedVerifiers": 3,
+   "stale": true,
+   "staleSince": 26718115,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0xab6ebe9472e2e4b6fe720dad16701f32ab905cc6",
@@ -3297,7 +3312,10 @@
    "type": "ProxyOFT",
    "eids": [],
    "outcome": "NO_PEERS",
-   "results": []
+   "results": [],
+   "stale": true,
+   "staleSince": 26718115,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0xf1648c50d2863f780c57849d812b4b7686031a3d",
@@ -3307,7 +3325,10 @@
    "type": "ProxyOFT",
    "eids": [],
    "outcome": "NO_PEERS",
-   "results": []
+   "results": [],
+   "stale": true,
+   "staleSince": 26718115,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0x1f033d91919ff79bb0fa66fcb378549f6746f03d",
@@ -3355,11 +3376,14 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "1000",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
-   "weakestUnboundedVerifiers": 3
+   "weakestUnboundedVerifiers": 3,
+   "stale": true,
+   "staleSince": 26718115,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0xb9c2321bb7d0db468f570d10a424d1cc8efd696c",
@@ -3598,7 +3622,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "31491506191",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -3608,7 +3632,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "31491506191",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -3618,7 +3642,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "31491506191",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -3628,7 +3652,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "31491506191",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -3638,7 +3662,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "31491506191",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -3648,7 +3672,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "31491506191",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -3658,7 +3682,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "31491506191",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -3668,7 +3692,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "31491506191",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -3678,7 +3702,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "31491506191",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -3688,7 +3712,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "31491506191",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -3698,7 +3722,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "31491506191",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -3708,7 +3732,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "31491506191",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -3718,11 +3742,14 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "31491506191",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
-   "weakestUnboundedVerifiers": 2
+   "weakestUnboundedVerifiers": 2,
+   "stale": true,
+   "staleSince": 26718115,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0x85d456b2dff1fd8245387c0bfb64dfb700e98ef3",
@@ -3771,11 +3798,14 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "16948651610",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
-   "weakestUnboundedVerifiers": 4
+   "weakestUnboundedVerifiers": 4,
+   "stale": true,
+   "staleSince": 26718115,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0x211cc4dd073734da055fbf44a2b4667d5e5fe5d2",
@@ -4164,7 +4194,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4174,7 +4204,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4184,7 +4214,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4194,7 +4224,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4204,7 +4234,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4214,7 +4244,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4224,7 +4254,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4234,7 +4264,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4244,7 +4274,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4254,7 +4284,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4264,7 +4294,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4274,7 +4304,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4284,7 +4314,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4294,7 +4324,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4304,7 +4334,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4314,7 +4344,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4324,7 +4354,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4334,7 +4364,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4344,7 +4374,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4354,7 +4384,7 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     },
     {
      "name": "inbound-limit",
@@ -4364,11 +4394,14 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "101979801274137",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
-   "weakestUnboundedVerifiers": 4
+   "weakestUnboundedVerifiers": 4,
+   "stale": true,
+   "staleSince": 26718115,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0x4eaf10d30a9e988c5e73b328a0ddbd4ffad73913",
@@ -4389,16 +4422,11 @@
    "routes": [
     {
      "eid": 30326,
-     "status": "LIVE",
-     "verifiers": 2,
-     "operators": [
-      "layerzero-labs",
-      "nethermind"
-     ],
-     "unmapped": [],
+     "status": "UNKNOWN",
+     "verifiers": null,
      "library": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
      "libraryIsDefault": false,
-     "confirmations": "40000"
+     "note": "getUlnConfig failed on 0xc02Ab410f0734EFa3F14628780e6e695156024C2: RPC Request failed."
     }
    ],
    "closedEids": [],
@@ -4410,16 +4438,16 @@
     {
      "name": "inbound-limit",
      "eid": 30326,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "21471",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "21471",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
-   "weakestUnboundedVerifiers": 2
+   "weakestUnboundedVerifiers": null
   },
   {
    "oapp": "0xcd2eb13d6831d4602d80e5db9230a57596cdca63",
@@ -4791,7 +4819,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "20000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 20000000 SD (0% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 20000000 SD (0% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4801,7 +4829,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "20000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 20000000 SD (0% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 20000000 SD (0% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4811,7 +4839,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "3000000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 3000000000 SD (0.98% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 3000000000 SD (0.98% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4821,7 +4849,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "10000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 10000000 SD (0% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 10000000 SD (0% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4831,7 +4859,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "2000000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 2000000000 SD (0.65% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 2000000000 SD (0.65% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4841,7 +4869,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "10000000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 10000000000 SD (3.28% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 10000000000 SD (3.28% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4851,7 +4879,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "10000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 10000000 SD (0% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 10000000 SD (0% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4861,7 +4889,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "10000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 10000000 SD (0% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 10000000 SD (0% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4871,7 +4899,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "10000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 10000000 SD (0% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 10000000 SD (0% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4881,7 +4909,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "2000000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 2000000000 SD (0.65% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 2000000000 SD (0.65% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4891,7 +4919,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "10000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 10000000 SD (0% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 10000000 SD (0% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4901,7 +4929,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "10000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 10000000 SD (0% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 10000000 SD (0% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4911,7 +4939,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "2000000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 2000000000 SD (0.65% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 2000000000 SD (0.65% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4921,7 +4949,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "10000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 10000000 SD (0% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 10000000 SD (0% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4931,7 +4959,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "2000000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 2000000000 SD (0.65% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 2000000000 SD (0.65% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4941,7 +4969,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "2000000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 2000000000 SD (0.65% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 2000000000 SD (0.65% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4951,7 +4979,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "2000000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 2000000000 SD (0.65% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 2000000000 SD (0.65% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4961,7 +4989,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "10000000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 10000000000 SD (3.28% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 10000000000 SD (3.28% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4971,7 +4999,7 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "1000000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 1000000000 SD (0.32% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 1000000000 SD (0.32% of escrow)"
     },
     {
      "name": "inbound-limit",
@@ -4981,11 +5009,14 @@
      "outcome": "INBOUND_LIMIT",
      "revert": "InboundRateLimitExceeded()",
      "maxAcceptedSD": "1000000000",
-     "proof": "small ok · full reverts (InboundRateLimitExceeded()) · max accepted 1000000000 SD (0.32% of escrow)"
+     "proof": "small ok \u00b7 full reverts (InboundRateLimitExceeded()) \u00b7 max accepted 1000000000 SD (0.32% of escrow)"
     }
    ],
    "crossCheck": "agree",
-   "weakestUnboundedVerifiers": null
+   "weakestUnboundedVerifiers": null,
+   "stale": true,
+   "staleSince": 26718115,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0xfe7fe01f8b9a76803af3750144c2715d9bcf7d0d",
@@ -5179,7 +5210,7 @@
     {
      "name": "inbound-limit",
      "eid": 30102,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -5189,7 +5220,7 @@
     {
      "name": "inbound-limit",
      "eid": 30110,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -5199,7 +5230,7 @@
     {
      "name": "inbound-limit",
      "eid": 30111,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -5209,7 +5240,7 @@
     {
      "name": "inbound-limit",
      "eid": 30165,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -5219,7 +5250,7 @@
     {
      "name": "inbound-limit",
      "eid": 30183,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -5229,7 +5260,7 @@
     {
      "name": "inbound-limit",
      "eid": 30184,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -5239,7 +5270,7 @@
     {
      "name": "inbound-limit",
      "eid": 30214,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -5249,7 +5280,7 @@
     {
      "name": "inbound-limit",
      "eid": 30243,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -5259,7 +5290,7 @@
     {
      "name": "inbound-limit",
      "eid": 30260,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -5269,7 +5300,7 @@
     {
      "name": "inbound-limit",
      "eid": 30280,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -5279,7 +5310,7 @@
     {
      "name": "inbound-limit",
      "eid": 30303,
-     "forkBlock": 26716990,
+     "forkBlock": 26718115,
      "escrowSD": "0",
      "outcome": "UNKNOWN",
      "revert": "Error(ERC20: transfer amount exceeds balance)",
@@ -5300,6 +5331,6 @@
  },
  "selfCheck": {
   "ok": true,
-  "detail": "non-endpoint → OnlyEndpoint(0x000000000000000000000000000000000000bEEF); wrong peer → OnlyPeer(30110,0xabababababababababababababababababababababababababababababababab)"
+  "detail": "non-endpoint \u2192 OnlyEndpoint(0x000000000000000000000000000000000000bEEF); wrong peer \u2192 OnlyPeer(30110,0xabababababababababababababababababababababababababababababababab)"
  }
 }

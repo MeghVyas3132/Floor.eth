@@ -1,5 +1,5 @@
 {
- "block": 142143011,
+ "block": 142210354,
  "rpcs": [
   "bsc-dataseed.bnbchain.org",
   "bsc-rpc.publicnode.com"
@@ -49,7 +49,7 @@
     {
      "name": "inbound-limit",
      "eid": 30361,
-     "forkBlock": 142143011,
+     "forkBlock": 142210354,
      "escrowSD": "1799348",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,

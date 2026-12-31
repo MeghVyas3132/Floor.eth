@@ -1,5 +1,5 @@
 {
- "block": 26748956,
+ "block": 26751512,
  "rpcs": [
   "eth-mainnet.public.blastapi.io",
   "api.zan.top",
@@ -87,7 +87,7 @@
     {
      "name": "inbound-limit",
      "eid": 30362,
-     "forkBlock": 26748956,
+     "forkBlock": 26751512,
      "escrowSD": "1797963",
      "outcome": "TEST_ERROR",
      "revert": "Error(from is blocked)",
@@ -153,11 +153,14 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "73932350",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
-   "weakestUnboundedVerifiers": 2
+   "weakestUnboundedVerifiers": 2,
+   "stale": true,
+   "staleSince": 26751512,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0xc6f59a4fd50cac677b51558489e03138ac1784ec",
@@ -558,7 +561,10 @@
     }
    ],
    "crossCheck": "unavailable",
-   "weakestUnboundedVerifiers": null
+   "weakestUnboundedVerifiers": null,
+   "stale": true,
+   "staleSince": 26751512,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0x23432452b720c80553458496d4d9d7c5003280d0",
@@ -605,11 +611,14 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "14220839929",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(FXS::_moveVotes: vote amount underflows)) → REVIEW: full+1 revert is not a known balance error"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(FXS::_moveVotes: vote amount underflows)) \u2192 REVIEW: full+1 revert is not a known balance error"
     }
    ],
    "crossCheck": "agree",
-   "weakestUnboundedVerifiers": 2
+   "weakestUnboundedVerifiers": 2,
+   "stale": true,
+   "staleSince": 26751512,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0x3a7647c1323144a16e7d0d71a581e3fe5bd95299",
@@ -669,7 +678,10 @@
    "lzVersion": "v1",
    "eids": [],
    "outcome": "NO_PEERS",
-   "results": []
+   "results": [],
+   "stale": true,
+   "staleSince": 26751512,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0x59ea2825d8ad7d60cc6aa77ffbdd0e89c0fbf539",
@@ -717,11 +729,14 @@
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "49809041",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
-   "weakestUnboundedVerifiers": 3
+   "weakestUnboundedVerifiers": 3,
+   "stale": true,
+   "staleSince": 26751512,
+   "lastError": "RPC Request failed."
   },
   {
    "oapp": "0xaa798bf5ec09b6e3bc059ea4d36d4ca53e063ef7",
@@ -774,12 +789,12 @@
     {
      "name": "inbound-limit",
      "eid": 30280,
-     "forkBlock": 26748956,
+     "forkBlock": 26751512,
      "escrowSD": "1994564",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "1994564",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -826,12 +841,12 @@
     {
      "name": "inbound-limit",
      "eid": 30377,
-     "forkBlock": 26748956,
+     "forkBlock": 26751512,
      "escrowSD": "382748",
      "outcome": "NO_INBOUND_LIMIT",
      "revert": null,
      "maxAcceptedSD": "382748",
-     "proof": "full escrow released in one inbound message · full+1 reverts (Error(ERC20: transfer amount exceeds balance)) → escrow is the only ceiling"
+     "proof": "full escrow released in one inbound message \u00b7 full+1 reverts (Error(ERC20: transfer amount exceeds balance)) \u2192 escrow is the only ceiling"
     }
    ],
    "crossCheck": "agree",
@@ -846,6 +861,6 @@
  },
  "selfCheck": {
   "ok": true,
-  "detail": "non-endpoint → OnlyEndpoint(0x000000000000000000000000000000000000bEEF); wrong peer → OnlyPeer(30110,0xabababababababababababababababababababababababababababababababab)"
+  "detail": "non-endpoint \u2192 OnlyEndpoint(0x000000000000000000000000000000000000bEEF); wrong peer \u2192 OnlyPeer(30110,0xabababababababababababababababababababababababababababababababab)"
  }
 }
